@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Law Appeal Experts | Cutting Edge Litigation | Los Angeles</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* CRITICAL FIX 1: Border-box for predictable layouts */
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-blue: #1a3a6c;
+            --secondary-blue: #2a5aa7;
+            --accent-gold: #d4af37;
+            --accent-red: #c1272d;
+            --light-gray: #f8f9fa;
+            --dark-gray: #333333;
+            --transition: all 0.3s ease;
+            
+            /* CRITICAL FIX 2: Consistent spacing scale */
+            --space-unit: 0.5rem; /* 8px if base font is 16px */
+            --space-xs: calc(var(--space-unit) * 1);  /* 0.5rem / 8px  */
+            --space-sm: calc(var(--space-unit) * 2);  /* 1rem   / 16px */
+            --space-md: calc(var(--space-unit) * 3);  /* 1.5rem / 24px */
+            --space-lg: calc(var(--space-unit) * 5);  /* 2.5rem / 40px */
+            --space-xl: calc(var(--space-unit) * 10); /* 5rem   / 80px */
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-gray);
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            color: var(--primary-blue);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--space-sm);
+        }
+        
+        /* ========== UPDATED HEADER STYLES ========== */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--space-sm) var(--space-sm); /* Fixed: Added consistent horizontal padding */
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-text {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            text-decoration: none;
+        }
+        
+        .logo-text span {
+            color: var(--accent-gold);
+        }
+        
+        .logo-tagline {
+            font-size: 0.7rem;
+            color: var(--secondary-blue);
+            margin-left: var(--space-sm);
+            padding-left: var(--space-sm);
+            border-left: 1px solid #ddd;
+        }
+        
+        /* FIXED: Improved navigation spacing */
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-menu li {
+            margin-left: var(--space-md); /* Reduced from var(--space-lg) for better spacing */
+        }
+        
+        /* FIXED: Enhanced CTA button in navigation */
+        .nav-menu li:last-child a.cta-button {
+            background-color: var(--accent-gold);
+            color: var(--primary-blue);
+            margin-left: var(--space-sm);
+            padding: var(--space-xs) var(--space-md);
+            font-weight: 700;
+        }
+        
+        .nav-menu li:last-child a.cta-button:hover {
+            background-color: #e6c130; /* Slightly darker gold on hover */
+            transform: translateY(-2px);
+        }
+        
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--dark-gray);
+            font-weight: 600;
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .nav-menu a:hover {
+            color: var(--secondary-blue);
+        }
+        
+        .nav-menu a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-gold);
+            left: 0;
+            bottom: -5px;
+            transition: var(--transition);
+        }
+        
+        .nav-menu a:hover:after {
+            width: 100%;
+        }
+        
+        .cta-button {
+            background-color: var(--accent-red);
+            color: white;
+            padding: var(--space-sm) var(--space-lg);
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            display: inline-block;
+        }
+        
+        .cta-button:hover {
+            background-color: #a02025;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(193, 39, 45, 0.3);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary-blue);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        /* ========== END UPDATED HEADER STYLES ========== */
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 58, 108, 0.9), rgba(26, 58, 108, 0.8)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 150px 0 var(--space-xl);
+            text-align: center;
+        }
+        
+        .hero h1 {
+            color: white;
+            font-size: 2.8rem;
+            margin-bottom: var(--space-sm);
+            line-height: 1.2;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: var(--space-md);
+            color: #f0f0f0;
+        }
+        
+        .hero-phone {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: var(--space-md);
+            color: var(--accent-gold);
+        }
+        
+        .urgency-banner {
+            background-color: var(--accent-red);
+            color: white;
+            padding: var(--space-sm);
+            border-radius: 4px;
+            margin: var(--space-md) auto;
+            max-width: 800px;
+            font-weight: 600;
+        }
+        
+        /* Services Section */
+        .services {
+            padding: var(--space-xl) 0;
+            background-color: var(--light-gray);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: var(--space-xl);
+            font-size: 2.2rem;
+        }
+        
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: var(--accent-gold);
+            margin: var(--space-sm) auto 0;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-md);
+        }
+        
+        .service-card {
+            background-color: white;
+            border-radius: 8px;
+            padding: var(--space-lg);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            text-align: center;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--secondary-blue);
+            margin-bottom: var(--space-sm);
+        }
+        
+        .service-card h3 {
+            margin-bottom: var(--space-sm);
+            font-size: 1.3rem;
+        }
+        
+        /* Urgency Section */
+        .urgency {
+            padding: var(--space-xl) 0;
+            background-color: white;
+        }
+        
+        .urgency-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .urgency-content h2 {
+            color: var(--accent-red);
+            margin-bottom: var(--space-sm);
+        }
+        
+        .deadline-warning {
+            background-color: #fff9e6;
+            border-left: 5px solid var(--accent-gold);
+            padding: var(--space-sm);
+            margin: var(--space-md) 0;
+            text-align: left;
+        }
+        
+        /* Consultation Section */
+        .consultation {
+            padding: var(--space-xl) 0;
+            background-color: var(--primary-blue);
+            color: white;
+        }
+        
+        .consultation h2 {
+            color: white;
+            text-align: center;
+            margin-bottom: var(--space-sm);
+        }
+        
+        .consultation-container {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: var(--space-xl);
+        }
+        
+        .consultation-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .consultation-form {
+            flex: 1;
+            min-width: 300px;
+            background-color: white;
+            padding: var(--space-lg);
+            border-radius: 8px;
+            color: var(--dark-gray);
+        }
+        
+        .form-group {
+            margin-bottom: var(--space-sm);
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: var(--space-xs);
+            font-weight: 600;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: var(--space-sm);
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: 'Open Sans', sans-serif;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: #ddd;
+            padding: var(--space-xl) 0 var(--space-lg);
+        }
+        
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-xl);
+            margin-bottom: var(--space-xl);
+        }
+        
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: var(--space-sm);
+        }
+        
+        .footer-logo span {
+            color: var(--accent-gold);
+        }
+        
+        .footer-contact p {
+            margin-bottom: var(--space-xs);
+        }
+        
+        .footer-contact i {
+            color: var(--accent-gold);
+            margin-right: var(--space-xs);
+            width: 20px;
+        }
+        
+        .footer-links h3 {
+            color: white;
+            margin-bottom: var(--space-sm);
+            font-size: 1.2rem;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: var(--space-xs);
+        }
+        
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-gold);
+            padding-left: var(--space-xs);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: var(--space-lg);
+            border-top: 1px solid #444;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+        
+        /* ========== UPDATED RESPONSIVE DESIGN ========== */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+            
+            .consultation-container {
+                flex-direction: column;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-container {
+                flex-wrap: wrap;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            /* FIXED: Enhanced mobile menu dropdown */
+            .nav-menu {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                margin-top: var(--space-sm);
+                background-color: white;
+                padding: var(--space-md);
+                border-radius: 0 0 8px 8px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+                position: absolute;
+                left: 0;
+                top: 100%;
+                z-index: 999;
+            }
+            
+            .nav-menu.active {
+                display: flex;
+            }
+            
+            .nav-menu li {
+                margin: 0;
+            }
+            
+            .nav-menu a {
+                display: block;
+                padding: var(--space-sm) 0;
+                border-bottom: 1px solid #f0f0f0;
+            }
+            
+            .nav-menu li:last-child a {
+                border-bottom: none;
+                margin-top: var(--space-xs);
+            }
+            
+            .hero {
+                padding: 130px 0 var(--space-lg);
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .hero-phone {
+                font-size: 1.6rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: var(--space-sm);
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .logo {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            /* FIXED: Improved mobile logo tagline alignment */
+            .logo-tagline {
+                margin-left: 0;
+                margin-top: var(--space-xs);
+                padding-left: var(--space-sm);
+                border-left: 2px solid var(--accent-gold);
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#" class="logo-text">Cutting Edge<span>Litigation</span></a>
+                <div class="logo-tagline">A Different Kind of Litigation Firm</div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Appeal Services</a></li>
+                <li><a href="#urgency">Appeal Deadlines</a></li>
+                <li><a href="#consultation">Free Consultation</a></li>
+                <li><a href="tel:2132186393" class="cta-button"><i class="fas fa-phone"></i> (213) 218-6393</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Family Law Appeal Experts in Los Angeles</h1>
+            <div class="hero-subtitle">Did you recently lose in court in a family law matter?</div>
+            <div class="hero-phone">
+                <i class="fas fa-phone"></i> (213) 218-6393
+            </div>
+            <p>Was the judge's ruling wrong, inequitable, or unfair? Is the matter urgent?</p>
+            <div class="urgency-banner">
+                <i class="fas fa-exclamation-triangle"></i> APPEAL FILING DEADLINES ARE STRICT AND SHORT! ACT NOW!
+            </div>
+            <a href="#consultation" class="cta-button">FREE CONSULTATION</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Family Law Appeal Services</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto var(--space-xl);">Our experienced attorneys specialize in appealing unfair family court decisions. We handle all aspects of family law appeals with precision and dedication.</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>Child Custody & Visitation</h3>
+                    <p>Appealing unjust custody decisions and parenting time arrangements to protect your parental rights.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>Division of Assets</h3>
+                    <p>Challenging inequitable property division and financial settlements in divorce cases.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Child & Spousal Support</h3>
+                    <p>Appealing incorrect support calculations and unjust support orders.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3>Unfair Rulings</h3>
+                    <p>Challenging judicial errors, bias, or misapplication of law in family court decisions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgency Section -->
+    <section class="urgency" id="urgency">
+        <div class="container">
+            <div class="urgency-content">
+                <h2>YOU ARE NOT POWERLESS...THERE IS SOMETHING THAT YOU CAN DO! APPEAL!</h2>
+                <p>But you must act NOW! Appeal filing deadlines can be complicated, short, and are VERY STRICT!</p>
+                
+                <div class="deadline-warning">
+                    <h3><i class="fas fa-clock"></i> Strict Filing Deadlines</h3>
+                    <p>In California, the deadline to file a notice of appeal in a family law matter is typically 60 days from the date the judgment is entered. However, this can vary based on the specific circumstances of your case. Don't risk missing this critical deadline!</p>
+                </div>
+                
+                <p><strong>If you do not appeal in time, you will lose the chance to appeal the judgment FOREVER.</strong></p>
+                <p>Our attorneys understand the complex procedural requirements and will ensure your appeal is filed correctly and on time.</p>
+                
+                <a href="tel:2132186393" class="cta-button" style="margin-top: var(--space-md);">CALL NOW: (213) 218-6393</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Section -->
+    <section class="consultation" id="consultation">
+        <div class="container">
+            <h2>FREE Consultation! Call Us Today!</h2>
+            <p style="text-align: center; margin-bottom: var(--space-xl); max-width: 800px; margin-left: auto; margin-right: auto;">Don't let an unfair family court decision stand. Contact our expert appeal attorneys for a free, confidential consultation to discuss your options.</p>
+            
+            <div class="consultation-container">
+                <div class="consultation-text">
+                    <h3>Why Choose Cutting Edge Litigation?</h3>
+                    <ul style="margin-top: var(--space-sm); padding-left: var(--space-sm);">
+                        <li style="margin-bottom: var(--space-xs);">Experienced family law appeal specialists</li>
+                        <li style="margin-bottom: var(--space-xs);">Deep understanding of California appellate procedures</li>
+                        <li style="margin-bottom: var(--space-xs);">Aggressive advocacy for your rights</li>
+                        <li style="margin-bottom: var(--space-xs);">Personalized attention to every case</li>
+                        <li style="margin-bottom: var(--space-xs);">Proven track record of successful appeals</li>
+                    </ul>
+                    
+                    <div style="margin-top: var(--space-md); font-size: 1.2rem;">
+                        <p><i class="fas fa-phone" style="color: var(--accent-gold);"></i> <strong>(213) 218-6393</strong></p>
+                        <p><i class="fas fa-map-marker-alt" style="color: var(--accent-gold);"></i> <strong>Los Angeles, CA</strong></p>
+                        <p><i class="fas fa-clock" style="color: var(--accent-gold);"></i> <strong>Available for urgent consultations</strong></p>
+                    </div>
+                </div>
+                
+                <div class="consultation-form">
+                    <h3 style="color: var(--primary-blue); margin-bottom: var(--space-sm);">Request a Free Consultation</h3>
+                    <form id="consultationForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="case-type">Type of Case</label>
+                            <select id="case-type">
+                                <option value="">Select case type</option>
+                                <option value="custody">Child Custody/Visitation</option>
+                                <option value="assets">Division of Assets</option>
+                                <option value="support">Child/Spousal Support</option>
+                                <option value="other">Other Family Law Matter</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Brief Description of Your Situation</label>
+                            <textarea id="message" rows="4"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="cta-button" style="width: 100%;">REQUEST FREE CONSULTATION</button>
+                        <p style="font-size: 0.8rem; margin-top: var(--space-xs); text-align: center;">By submitting, you agree to be contacted about your case.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo">Cutting Edge<span>Litigation</span></div>
+                    <p>A Different Kind of Litigation Firm specializing in family law appeals and complex legal matters in Los Angeles and throughout California.</p>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Information</h3>
+                    <p><i class="fas fa-phone"></i> (213) 218-6393</p>
+                    <p><i class="fas fa-envelope"></i> info@cuttingedgelitigation.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Los Angeles, CA</p>
+                    <p><i class="fas fa-clock"></i> Urgent consultations available</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Legal Practice Areas</h3>
+                    <ul>
+                        <li><a href="#">Family Law Appeals</a></li>
+                        <li><a href="#">Divorce & Separation</a></li>
+                        <li><a href="#">Child Custody & Support</a></li>
+                        <li><a href="#">Civil Litigation</a></li>
+                        <li><a href="#">Business & Corporate Law</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© <span id="currentYear"></span> Cutting Edge Litigation, LLC. All rights reserved.</p>
+                <p>This website is for informational purposes only and does not constitute legal advice.</p>
+                <p style="margin-top: var(--space-sm); font-size: 0.8rem;">Cutting Edge Litigation, LLC, assists clients in various areas of law including: Annulment, Arbitration, Bankruptcy, Business, Child Support, Civil Litigation, Contracts, Corporate, Criminal Defense, Divorce, Employment, Family, Immigration, Intellectual Property, Personal Injury, Probate, Real Estate, Tax, Wills, and more.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle with enhanced animation
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.classList.toggle('active'); // Added for visual feedback
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking a link
+        const navLinks = document.querySelectorAll('.nav-menu a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileMenuBtn.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Form submission
+        const consultationForm = document.getElementById('consultationForm');
+        consultationForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your consultation request. We will contact you shortly!');
+            consultationForm.reset();
+        });
+        
+        // Set current year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
